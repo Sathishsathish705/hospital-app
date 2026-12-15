@@ -1,0 +1,15 @@
+#div{
+    display: flex;
+    justify-content: right;
+   
+    
+}
+#add{
+    border:2px solid rgb(23, 213, 20);
+    display: flex;
+    margin: 100px;
+    background-color: aliceblue;
+    flex-direction: column;
+    justify content: ;
+    
+}
